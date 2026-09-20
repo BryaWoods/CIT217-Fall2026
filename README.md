@@ -1,1 +1,5 @@
-# CIT217-Fall2026
+# CIT-217 Computer Organization
+
+Fall 2026
+
+This repository contains my work for CIT-217.
